@@ -1,0 +1,7 @@
+{
+  "name": "blockchain",
+  "version": "1.0.0",
+  "dependencies": {
+    "truffle": "^5.9.0"
+  }
+}
